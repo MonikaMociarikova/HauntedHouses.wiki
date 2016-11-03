@@ -1,0 +1,1 @@
+![Class diagram](https://github.com/MonikaMociarikova/HauntedHouses/blob/master/classDiagram.jpg)
