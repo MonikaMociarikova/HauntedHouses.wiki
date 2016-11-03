@@ -1,0 +1,1 @@
+![Use Case diagram](https://github.com/MonikaMociarikova/HauntedHouses/blob/master/useCaseDiagram.jpg)
